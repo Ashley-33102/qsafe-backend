@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Virtual environment folder (if named env)
+env/
+
+# Any sensitive images or keys
+*.key
+*.pem
